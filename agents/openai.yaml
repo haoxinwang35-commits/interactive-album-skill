@@ -1,0 +1,7 @@
+interface:
+  display_name: "Interactive 3D Album"
+  short_description: "Generate 3D photo album sites"
+  default_prompt: "Use $interactive-3d-album to create a new 3D interactive album from my photos and optional music."
+
+policy:
+  allow_implicit_invocation: true
